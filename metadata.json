@@ -1,0 +1,6 @@
+{
+  "name": "Yuristimuz",
+  "description": "Minimalist va mukammal professional yuridik maslahat, savol-javoblar va hujjatlar shablonlari platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
